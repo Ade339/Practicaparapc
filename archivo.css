@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+button {
+    background: #2563eb;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+}
+
+button:focus-visible {
+    outline: 3px solid #0f172a;
+}
