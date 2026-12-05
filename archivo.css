@@ -9,7 +9,7 @@ form {
     max-width: 400px;
     margin: 20px auto;
 }
-p {
+body {
     background-color:pink;
     opacity:0.3;
 }
